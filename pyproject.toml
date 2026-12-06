@@ -8,7 +8,7 @@ version = "1.2.1"
 description = "Credential validation tool for Active Directory Domain Services."
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.11,<3.15"
+requires-python = ">=3.11,<3.16"
 authors = [{ name = "StrongWind1" }]
 keywords = [
   "active-directory",
@@ -28,6 +28,7 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Topic :: Security",
 ]
 dependencies = ["pyasn1>=0.5", "impacket>=0.12"]
