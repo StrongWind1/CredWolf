@@ -145,11 +145,12 @@ options:
 ### `credwolf ntlm`
 
 ```
-usage: credwolf ntlm [-h] [-u USER | -U USERS_FILE] [-p PASSWORD |
-                     -P PASSWORDS_FILE | -H HASHES_FILE |
-                     --user-pass-file USER_PASS_FILE | --hash HASH_VALUE |
-                     --user-hash-file USER_HASH_FILE] --dc-ip DC_IP
-                     [--transport {smb,ldap,ldaps}]
+usage: credwolf -d DOMAIN ntlm [-h] [-u USER | -U USERS_FILE] [-p PASSWORD |
+                               -P PASSWORDS_FILE | -H HASHES_FILE |
+                               --user-pass-file USER_PASS_FILE |
+                               --hash HASH_VALUE |
+                               --user-hash-file USER_HASH_FILE] --dc-ip DC_IP
+                               [--transport {smb,ldap,ldaps}]
 
 options:
   -h, --help            show this help message and exit
@@ -181,14 +182,17 @@ target:
 ### `credwolf kerberos`
 
 ```
-usage: credwolf kerberos [-h] [-u USER | -U USERS_FILE] [-p PASSWORD]
-                         [-P PASSWORDS_FILE] [--rc4-file RC4_FILE]
-                         [--aes128-file AES128_FILE]
-                         [--aes256-file AES256_FILE] [--rc4-key RC4_KEY]
-                         [--aes128-key AES128_KEY] [--aes256-key AES256_KEY]
-                         [--ticket TICKET] [--user-key-file USER_KEY_FILE]
-                         --kdc-ip KDC_IP [--transport {tcp,udp}]
-                         [-e {rc4,aes128,aes256}]
+usage: credwolf -d DOMAIN kerberos [-h] [-u USER | -U USERS_FILE]
+                                   [-p PASSWORD] [-P PASSWORDS_FILE]
+                                   [--rc4-file RC4_FILE]
+                                   [--aes128-file AES128_FILE]
+                                   [--aes256-file AES256_FILE]
+                                   [--rc4-key RC4_KEY]
+                                   [--aes128-key AES128_KEY]
+                                   [--aes256-key AES256_KEY] [--ticket TICKET]
+                                   [--user-key-file USER_KEY_FILE]
+                                   --kdc-ip KDC_IP [--transport {tcp,udp}]
+                                   [-e {rc4,aes128,aes256}]
 
 options:
   -h, --help            show this help message and exit
@@ -231,8 +235,8 @@ target:
 ### `credwolf userenum`
 
 ```
-usage: credwolf userenum [-h] [-u USER | -U USERS_FILE] --kdc-ip KDC_IP
-                         [--transport {tcp,udp}]
+usage: credwolf -d DOMAIN userenum [-h] [-u USER | -U USERS_FILE]
+                                   --kdc-ip KDC_IP [--transport {tcp,udp}]
 
 options:
   -h, --help            show this help message and exit
